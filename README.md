@@ -62,7 +62,7 @@ ROUGH SCREEN, not an engineering estimate. Methanol price assumed $450/t.
   21.9  Wastewater plant, CA       ~ 1847 t/yr  ~$  831,000/yr  gas already under a power contract
   11.1  Old landfill, OH           ~ 1303 t/yr  ~$  586,000/yr  low methane: may need upgrading
    4.3  Dairy farm, WI             ~  967 t/yr  ~$  435,000/yr  high H2S: needs cleanup before reforming
-  -9.9  Food waste digester, NY    ~  255 t/yr  ~$  115,000/yr  too small for one unit
+   0.0  Food waste digester, NY    ~  255 t/yr  ~$  115,000/yr  too small for one unit
 ```
 
 ## What's in the repo

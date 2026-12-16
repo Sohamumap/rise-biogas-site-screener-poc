@@ -28,7 +28,7 @@ def score_site(s, unit_min_tpy=500, unit_max_tpy=5000, meoh_price=450):
         flags.append("too small for one unit")
     if tpy > unit_max_tpy:
         flags.append("larger than one unit: multiple units")
-    score = (min(tpy, unit_max_tpy) / unit_max_tpy) * 100 - 15 * len([f for f in flags if "multiple" not in f])
+    score = max(0.0, (min(tpy, unit_max_tpy) / unit_max_tpy) * 100 - 15 * len([f for f in flags if "multiple" not in f]))
     return {"site": s["name"], "methanol_tpy": round(tpy), "revenue_usd_y": round(tpy * meoh_price, -3),
             "fits_unit": fits or tpy > unit_max_tpy, "flags": flags, "score": round(score, 1)}
 
