@@ -1,0 +1,5 @@
+[{"name": "Dairy farm, WI", "biogas_nm3_h": 220, "ch4_frac": 0.60, "h2s_ppm": 2500},
+ {"name": "Landfill, TX", "biogas_nm3_h": 900, "ch4_frac": 0.50, "h2s_ppm": 300, "current_use": "flared"},
+ {"name": "Wastewater plant, CA", "biogas_nm3_h": 400, "ch4_frac": 0.63, "h2s_ppm": 400, "current_use": "grid_power_contract"},
+ {"name": "Food waste digester, NY", "biogas_nm3_h": 60, "ch4_frac": 0.58},
+ {"name": "Old landfill, OH", "biogas_nm3_h": 500, "ch4_frac": 0.40, "uptime": 0.8}]
